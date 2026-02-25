@@ -1,1 +1,7 @@
-{}
+{
+  "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f": "PRUEBA-EICAR (No es peligroso)",
+  "44d88612fea8a8f36de82e1278abb02f": "PRUEBA-EICAR-MD5",
+  "3395856ce81f2b7382dee72602f798b642f14140": "WannaCry.Ransomware",
+  "5e884898da28047151d0e56f8dc6292773603d0d6aabbdd62a11ef721d1542d8": "Locky.Ransomware",
+  "e595ef369d7507347a505f5607997237": "Trojan.AgentTesla"
+}
